@@ -1,8 +1,0 @@
-/* Simple line illustrations for menu categories (no photos needed). */
-const ICONS = {
-  puff: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 44 L32 14 L56 44 Z"/><path d="M14 44 L32 22 L50 44"/><path d="M8 44 Q32 52 56 44"/><path d="M24 36h16"/></svg>`,
-  croissant: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40 Q12 22 32 20 Q52 22 56 40 Q48 34 44 40 Q38 30 32 30 Q26 30 20 40 Q16 34 8 40Z"/><path d="M26 30 L24 40M38 30 L40 40M32 30 V40"/></svg>`,
-  donut: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="7"/><path d="M14 26 Q20 18 30 16M40 17 Q48 20 51 28M50 40 Q46 47 38 50M24 50 Q17 46 13 38"/><path d="M22 30l2 3M42 26l3-1M40 42l2 3M26 42l-3 1M33 20l1 3"/></svg>`,
-  shake: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22h28l-4 34H22Z"/><path d="M16 22 Q16 12 32 12 Q48 12 48 22"/><path d="M36 12 L42 3"/><path d="M20 32h24"/></svg>`,
-  icecream: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 30 L32 58 L44 30"/><path d="M18 30 Q14 18 26 16 Q30 6 40 12 Q50 14 46 30 Z"/><path d="M24 36l14 0M27 43h9"/></svg>`
-};
