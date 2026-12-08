@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2f180d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Baker's World · Fresh Bakery in Kolapakkam, Porur</title>
+  <meta name="description" content="Baker's World, Maxworth Nagar, Kolapakkam. Fresh puffs, rolls, croissants, donuts, milkshakes and ice cream. Order online and pick up or get it delivered.">
+</head>
+<body data-page="home">
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="wordmark" href="index.html">Baker's <span>World</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav="home" aria-current="page">Home</a></li>
+        <li><a href="index.html#about" data-nav="about">About</a></li>
+        <li><a href="menu.html" data-nav="menu">Menu &amp; Order</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart aria-label="Open your order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l-1.5 12h-11z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-label">Order</span><span class="cart-count">0</span>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Maxworth Nagar · Kolapakkam</p>
+          <h1>Fresh from the oven, <span class="gold">ready when you are.</span></h1>
+          <p class="lead">Hot puffs after school, a croissant with your morning coffee, or a thick milkshake on a warm evening. Order from your phone, then pick it up or have it delivered nearby.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-gold" href="menu.html">Order now</a>
+            <a class="btn btn-outline" href="#visit">Visit the shop</a>
+          </div>
+          <div class="hero-meta">
+            <div data-open-status></div>
+            <div>Puffs from <strong class="gold">&nbsp;₹20</strong></div>
+            <div>Pay by cash or UPI</div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="ic" data-icon="croissant"></div><div class="ic" data-icon="shake"></div>
+          <div class="ic" data-icon="icecream"></div><div class="ic" data-icon="puff"></div>
+          <div class="ic" data-icon="donut"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What we bake</p>
+          <h2>Five counters, one tray</h2>
+          <p class="muted">Pick a category to jump straight to it on the menu.</p>
+        </div>
+        <div class="cat-grid" id="cat-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How ordering works</p>
+          <h2>Scan, tap, pick up</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Scan or open</h3><p>Scan the QR code at the counter, or open this site on your phone.</p></div>
+          <div class="step reveal"><h3>Choose your pack</h3><p>Pick single pieces, boxes of 4 or a party box of 10. Shakes come in regular or large.</p></div>
+          <div class="step reveal"><h3>Send the order</h3><p>Your order goes straight to the shop on WhatsApp, already itemised and totalled.</p></div>
+          <div class="step reveal"><h3>Collect &amp; pay</h3><p>Pick it up hot from the counter or get it delivered nearby. Pay by cash or UPI.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">About us</p>
+          <h2>Your neighbourhood bakery on Sindhu Salai</h2>
+          <p class="muted" style="margin-top:1rem">Baker's World is a neighbourhood bakery in Maxworth Nagar, Kolapakkam, open from early morning to late night. Schoolchildren stop by for an after-school snack, office-goers grab breakfast on the way out, and families come in for evening shakes and ice cream.</p>
+          <ul class="feature-list">
+            <li><span class="tick">✓</span><div><strong>Baked through the day</strong><br><span class="muted">Puffs and rolls come out in small batches, so you get them warm.</span></div></li>
+            <li><span class="tick">✓</span><div><strong>Pocket-friendly prices</strong><br><span class="muted">Snacks priced for students, with savings on boxes and party packs.</span></div></li>
+            <li><span class="tick">✓</span><div><strong>Veg and non-veg, clearly marked</strong><br><span class="muted">Every item carries the green or red mark, and the menu has a veg-only filter.</span></div></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="cake-band" style="flex-direction:column;align-items:flex-start">
+            <p class="eyebrow">Birthdays &amp; parties</p>
+            <h3 style="font-size:1.6rem">Custom cakes &amp; bulk snack boxes</h3>
+            <p class="muted">Theme cakes for birthdays, and party boxes of puffs and donuts for school events and get-togethers. Tell us the date, the count and the flavour.</p>
+            <a class="btn btn-gold" href="contact.html#enquiry">Send an enquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Visit us</p>
+          <h2>Find the shop</h2>
+          <div class="info-card" style="margin-top:1.5rem">
+            <div class="info-row"><span class="k">Address</span><span>Sindhu Salai, Maxworth Nagar Phase 1, Porur, Kolapakkam, Tamil Nadu 600125</span></div>
+            <div class="info-row"><span class="k">Hours</span><span>Monday to Sunday, 8:00 AM – 11:00 PM</span></div>
+            <div class="info-row"><span class="k">Phone</span><span><a href="tel:+919940479484">+91 99404 79484</a></span></div>
+          </div>
+          <div class="hero-ctas" style="margin-top:1.5rem">
+            <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Bakers+world+Maxworth+Nagar+Kolapakkam&query_place_id=ChIJ_7vGYANhUjoRyniuUSyMnWw" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn-outline" href="tel:+919940479484">Call the shop</a>
+          </div>
+        </div>
+        <iframe class="map-frame reveal" title="Map showing Baker's World, Kolapakkam" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=13.0147587,80.1532667&z=16&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="wordmark" href="index.html">Baker's <span>World</span></a>
+          <p class="muted" style="margin-top:.7rem;max-width:22rem">Fresh puffs, Danish pastries, donuts, shakes and ice cream in Maxworth Nagar, Kolapakkam.</p>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Sindhu Salai, Maxworth Nagar Phase 1, Kolapakkam, Chennai 600125</li>
+            <li>Open daily, 8 AM – 11 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="menu.html">Order online</a></li>
+            <li><a href="tel:+919940479484">Call +91 99404 79484</a></li>
+            <li><a href="https://wa.me/919940479484" target="_blank" rel="noopener">WhatsApp us</a></li>
+            <li><a href="qr.html">Shop QR code</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year></span> Baker's World, Kolapakkam.</span>
+        <span>Website built by Vedanth Thata · Mesa School</span>
+      </div>
+    </div>
+  </footer>
+  <script src="menu-data.js"></script>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll("[data-icon]").forEach(function (el) { el.innerHTML = ICONS[el.dataset.icon]; });
+    document.getElementById("cat-grid").innerHTML = CATEGORIES.map(function (c) {
+      var from = Math.min.apply(null, MENU.filter(function (m) { return m.cat === c.id; }).map(function (m) { return m.skus[0].price; }));
+      return '<a class="cat-card reveal" href="menu.html#' + c.id + '"><div class="ic">' + ICONS[c.icon] + '</div><h3>' + c.name +
+        '</h3><p class="muted">' + c.blurb + '</p><p class="from">From ₹' + from + '</p></a>';
+    }).join("");
+  </script>
+</body>
+</html>
