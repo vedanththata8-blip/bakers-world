@@ -2,10 +2,11 @@
 
 A mobile-first ordering website for **Baker's World**, a neighbourhood bakery at Sindhu Salai, Maxworth Nagar Phase 1, Kolapakkam, Chennai 600125.
 
-Built by Vedanth Thata (Mesa School, UG30, Team 4B) as the Web Development final project.
+Built by Vedanth Thata as the Web Development final project.
 
 ## Features
-- Menu of 32 items in 5 categories (Puffs & Rolls, Danish Pastry, Donuts, Milkshakes, Ice Cream)
+- Menu of
+  32 items in 5 categories (Puffs & Rolls, Danish Pastry, Donuts, Milkshakes, Ice Cream)
 - Multiple SKUs per item: single / packs / party boxes, regular / large shakes, scoops / tubs
 - Cart saved in the browser, with quantity steppers and a floating cart bar on mobile
 - Checkout with validation: pickup or home delivery, time slots, notes
